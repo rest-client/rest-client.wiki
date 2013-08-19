@@ -11,6 +11,8 @@ Unless otherwise noted here, all thoughts and opinions here are mine alone, and 
 
 These are ideals, not absolutes, but code should always be developed in the direction of these ideals.
 
+## General
+
 * Keep things as simple as possible, but no simpler.
 * Class-based methods (`RestClient.get` and the like) handle the simpler cases, whereas instance methods (i.e., those in `RestClient::Resource`) handle more complex cases.
 
